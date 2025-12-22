@@ -17,7 +17,6 @@ Senior AI Architect and Advisor with deep experience designing and delivering en
 This GitHub profile hosts enterprise-oriented AI reference implementations and architectural blueprints.
 
 ### Conversational AI
-- AI Coach (AI Coche)
 - Conversational AI Tutor
 - AI Sales Representative
 - AI Performance Evaluator
